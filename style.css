@@ -1,0 +1,49 @@
+@font-face {
+    font-family: Roboto;
+    src: url(./fonts/Roboto-Regular.ttf);
+}
+font{
+   font-family: Roboto;
+font-weight: 400;
+font-style: Regular;
+font-size: 21.33px;
+line-height: 150%;
+letter-spacing: 0%;
+
+}
+
+.purpul{
+    color: #5E3BEE;
+}
+.border{
+    border: 2px solid #5E3BEE;
+    padding: 5px 5px 4px 4px;
+}
+.gfont{
+    font-family: Roboto;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 21.33px;
+line-height: 150%;
+letter-spacing: 0%;
+
+
+}
+.fonts{
+    font-family: Roboto;
+font-weight: 700;
+font-style: Bold;
+font-size: 74.67px;
+line-height: 120%;
+letter-spacing: 0%;
+
+}
+.p-color{
+    color: #1C1E53;
+}
+.black{
+    background-color: black;
+}
+.bcolor{
+    background-color: white;
+}
